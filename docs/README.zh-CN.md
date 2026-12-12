@@ -38,7 +38,7 @@
   <a href="#method">方法概览</a> ·
   <a href="#results">实验结果</a> ·
   <a href="#datasets">数据获取</a> ·
-  <a href="#roadmap">仓库与进展</a> ·
+  <a href="#repository-structure">仓库目录</a> ·
   <a href="#citation">引用与相关工作</a> ·
   <a href="#contact">联系方式</a>
 </p>
@@ -121,9 +121,9 @@
 
 **P-SIPN** 为本研究的私有临床短间隔随访队列，包含 **214 个肺结节**，相邻随访平均间隔为 **121 天**。受临床隐私与伦理规范限制，原始影像暂不公开分发。
 
-<a id="roadmap"></a>
+<a id="repository-structure"></a>
 
-## 📁 仓库目录与开源计划
+## 📁 仓库目录
 
 ```text
 UC-trilem/
@@ -137,14 +137,6 @@ UC-trilem/
 ├── utils/                  # 评估指标、日志与公共工具
 └── README.md               # 英文主文档
 ```
-
-### 开源进度
-
-- [x] 论文被 **AAAI 2027** 录用
-- [x] 发布项目主页、框架说明与数据获取指南
-- [ ] 开源核心模型代码（`models/`）与实验配置（`configs/`）
-- [ ] 开源训练、五折交叉验证与评估脚本（`scripts/`）
-- [ ] 发布预训练权重与复现说明
 
 <a id="citation"></a>
 

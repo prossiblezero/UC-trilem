@@ -38,7 +38,7 @@
   <a href="#method">Method</a> ·
   <a href="#results">Results</a> ·
   <a href="#datasets">Datasets</a> ·
-  <a href="#roadmap">Roadmap</a> ·
+  <a href="#repository-structure">Repository Structure</a> ·
   <a href="#citation">Citation</a> ·
   <a href="#contact">Contact</a>
 </p>
@@ -121,9 +121,9 @@ Curated from the National Lung Screening Trial (NLST), **NLST-LIPN** comprises *
 
 **P-SIPN** is a private clinical short-interval cohort containing **214 pulmonary nodules** with a mean adjacent follow-up interval of **121 days**. Due to clinical privacy and institutional regulations, raw scans are not publicly redistributable.
 
-<a id="roadmap"></a>
+<a id="repository-structure"></a>
 
-## 📁 Repository Structure & Roadmap
+## 📁 Repository Structure
 
 ```text
 UC-trilem/
@@ -137,14 +137,6 @@ UC-trilem/
 ├── utils/                  # Metrics, logging, and shared utilities
 └── README.md               # English documentation
 ```
-
-### Release Checklist
-
-- [x] Paper accepted to **AAAI 2027**
-- [x] Project homepage, architecture overview, and dataset access guide
-- [ ] Core model implementation (`models/`) & experiment configs (`configs/`)
-- [ ] Training, 5-fold cross-validation, and evaluation scripts (`scripts/`)
-- [ ] Pretrained weights & reproduction instructions
 
 <a id="citation"></a>
 
